@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELORA — Elegance in Every Detail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__logo">VELORA</div>
+    <nav class="nav__links">
+      <a href="#hero">Home</a>
+      <a href="#scene">Collection</a>
+      <a href="#bag-section">Accessories</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="#scene" class="btn btn--outline">Shop Now</a>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <canvas id="velora-canvas"></canvas>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">New Collection — 2026</p>
+      <h1 class="hero__title">
+        Elegance<br />
+        <em>in Every Detail</em>
+      </h1>
+      <p class="hero__subtitle">
+        Piezas contemporáneas diseñadas para la mujer que viste con intención.
+      </p>
+      <div class="hero__actions">
+        <a href="#scene" class="btn btn--primary">Shop Collection</a>
+        <a href="#about" class="btn btn--ghost">Discover VELORA</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>VELORA &nbsp;·&nbsp; Elegance &nbsp;·&nbsp; Contemporary Fashion &nbsp;·&nbsp; Minimal &nbsp;·&nbsp; Editorial &nbsp;·&nbsp; Premium &nbsp;·&nbsp;</span>
+      <span>VELORA &nbsp;·&nbsp; Elegance &nbsp;·&nbsp; Contemporary Fashion &nbsp;·&nbsp; Minimal &nbsp;·&nbsp; Editorial &nbsp;·&nbsp; Premium &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- SECCIÓN VESTIDO -->
+  <section class="scene-section" id="scene">
+    <div class="scene-section__text">
+      <p class="section-eyebrow">Crafted with Intention</p>
+      <h2 class="section-title">The Velora<br /><em>Signature Dress</em></h2>
+      <p class="section-body">
+        Cada pieza es una declaración silenciosa de gusto. Materiales seleccionados,
+        proporciones estudiadas, detalles que se descubren con el tiempo.
+      </p>
+      <a href="#contact" class="btn btn--primary">Pre-order Now</a>
+    </div>
+    <div class="scene-section__canvas-wrapper" id="dress-wrapper">
+      <p class="canvas-hint">— Arrastra para girar —</p>
+    </div>
+  </section>
+
+  <!-- SECCIÓN BOLSO -->
+  <section class="scene-section scene-section--dark" id="bag-section">
+    <div class="scene-section__canvas-wrapper scene-section__canvas-wrapper--dark" id="bag-wrapper">
+      <p class="canvas-hint canvas-hint--dark">— Arrastra para girar —</p>
+    </div>
+    <div class="scene-section__text scene-section__text--dark">
+      <p class="section-eyebrow">The Iconic Accessory</p>
+      <h2 class="section-title section-title--light">The Velora<br /><em>Signature Bag</em></h2>
+      <p class="section-body section-body--light">
+        El accesorio que completa cada look. Cuero seleccionado, herrajes dorados
+        y una silueta que trasciende las temporadas.
+      </p>
+      <a href="#contact" class="btn btn--primary">Discover More</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about__grid">
+      <div class="about__block about__block--accent">
+        <h3 class="about__block-num">01</h3>
+        <p class="about__block-title">Diseño Atemporal</p>
+        <p class="about__block-text">Creamos prendas que trascienden las temporadas, pensadas para durar tanto en calidad como en estilo.</p>
+      </div>
+      <div class="about__block">
+        <h3 class="about__block-num">02</h3>
+        <p class="about__block-title">Materiales Premium</p>
+        <p class="about__block-text">Seleccionamos cada tela y cada accesorio con criterio editorial y compromiso artesanal.</p>
+      </div>
+      <div class="about__block">
+        <h3 class="about__block-num">03</h3>
+        <p class="about__block-title">Mujer Contemporánea</p>
+        <p class="about__block-text">VELORA viste a la mujer que sabe exactamente quién es y cómo quiere presentarse al mundo.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo">VELORA</p>
+        <p class="footer__tagline">Elegance in Every Detail</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#hero">Home</a>
+        <a href="#scene">Collection</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 VELORA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
